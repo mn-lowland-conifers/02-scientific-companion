@@ -35,7 +35,7 @@ Rubber Fiber was assessed twice both in the field in an lab:
 
 ### Pedon Eligibility
 
-A pedon qualifies for use in the carbon stock calculation if it meets either of 2 criteria:
+Pedons used in the carbon stock calculation were taken from the Peat Inventory dataset. A pedon qualifies if it meets either of 2 criteria:
 
 - **Criteria A** — observed peat depth of ≥ 100 cm, with complete SOC% and bulk
   density (measured or class-mean gap-filled) on all organic horizons in the
